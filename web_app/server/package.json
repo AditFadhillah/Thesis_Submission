@@ -1,0 +1,12 @@
+{
+  "name": "fedt-server",
+  "version": "1.0.0",
+  "description": "FEDT Backend Server (Python/uvicorn)",
+  "scripts": {
+    "dev": "python -m uvicorn main:app --host 0.0.0.0 --port 5000 --reload",
+    "start": "python -m uvicorn main:app --host 0.0.0.0 --port 5000"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

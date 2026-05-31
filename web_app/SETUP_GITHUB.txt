@@ -1,0 +1,43 @@
+STEPS TO CREATE GITHUB REPOSITORY FOR WEB_APP
+================================================
+
+STEP 1: Install Required Tools
+-------------------------------
+1. Install Git: https://git-scm.com/download/win
+2. Install GitHub CLI: https://cli.github.com/
+
+STEP 2: Restart your terminal after installation
+
+STEP 3: Run these commands in PowerShell
+-----------------------------------------
+
+cd "c:\Users\fadhi\UNI\Master Thesis\web_app"
+
+git init
+
+git add .
+
+git commit -m "Initial commit"
+
+gh auth login
+
+gh repo create web_app --public --source=. --remote=origin --push
+
+
+ALTERNATIVE: Without GitHub CLI
+--------------------------------
+If you prefer not to use GitHub CLI:
+
+1. Run these commands:
+   cd "c:\Users\fadhi\UNI\Master Thesis\web_app"
+   git init
+   git add .
+   git commit -m "Initial commit"
+
+2. Go to https://github.com/new and create a new repository named "web_app"
+   (Don't initialize with README)
+
+3. Run these commands (replace YOUR_USERNAME with your GitHub username):
+   git remote add origin https://github.com/YOUR_USERNAME/web_app.git
+   git branch -M main
+   git push -u origin main

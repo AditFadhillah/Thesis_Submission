@@ -1,0 +1,101 @@
+.data-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.data-panel .placeholder {
+  color: #666;
+  font-style: italic;
+  padding: 1.5rem;
+}
+
+.design-section,
+.measurements-section {
+  margin-bottom: 1.5rem;
+}
+
+.table-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #e0e0e0;
+  margin: 0.5rem 0.5rem 0.3rem 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #3e3e42;
+}
+
+.data-table-wrapper {
+  overflow: auto;
+  padding: 0.5rem;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  font-family: 'Consolas', 'Monaco', monospace;
+}
+
+.data-table th,
+.data-table td {
+  padding: 0.35rem 0.5rem;
+  border: 1px solid #3e3e42;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.data-table th {
+  background-color: #2d2d30;
+  color: #e0e0e0;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.data-table th.sample-col {
+  background-color: #2a3a4a;
+}
+
+.data-table th.measure-col {
+  background-color: #3a2a2a;
+}
+
+.data-table td {
+  background-color: #1e1e1e;
+}
+
+.row-num {
+  color: #666;
+  text-align: center;
+  width: 2rem;
+}
+
+.sample-value {
+  color: #9cdcfe;
+}
+
+.design-value {
+  color: #ce9178;
+}
+
+.cell-input {
+  width: 100%;
+  background: transparent;
+  border: 1px solid transparent;
+  color: #d4d4d4;
+  font-family: inherit;
+  font-size: inherit;
+  padding: 0.15rem 0.3rem;
+  outline: none;
+}
+
+.cell-input:focus {
+  border-color: #5C81A6;
+  background-color: #252526;
+}
+
+.cell-input::placeholder {
+  color: #555;
+}

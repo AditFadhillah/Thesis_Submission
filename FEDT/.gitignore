@@ -1,0 +1,16 @@
+*.csv
+*.svg
+*.plf
+*.vcsettings
+*.zip
+*.stl
+*.xml
+*.DS_Store*
+__pycache__
+.ipynb_checkpoints/*
+expt_svgs/*
+expt_stls/*
+expt_pngs/*
+expt_csvs/*
+expt_flowcharts/*
+fedt_process.json

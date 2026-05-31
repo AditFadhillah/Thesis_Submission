@@ -1,0 +1,113 @@
+.instruction-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: transparent;
+  z-index: 2000;
+  pointer-events: none;
+}
+
+.instruction-modal {
+  background: #2a2a2a;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  min-width: 400px;
+  max-width: 600px;
+  overflow: hidden;
+  outline: none;
+  pointer-events: auto;
+}
+
+.instruction-header {
+  background: #4a90d9;
+  color: white;
+  padding: 16px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: auto;
+}
+
+.instruction-body {
+  padding: 20px;
+  pointer-events: auto;
+}
+
+.instruction-prompt {
+  color: #e0e0e0;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 16px 0;
+  white-space: pre-wrap;
+}
+
+.instruction-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background: #1e1e1e;
+  color: #e0e0e0;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.instruction-input:focus {
+  border-color: #4a90d9;
+}
+
+.press-enter-hint {
+  color: #888;
+  font-size: 13px;
+  font-style: italic;
+  text-align: center;
+  margin: 12px 0 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #3a3a3a;
+}
+
+.instruction-footer {
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #3a3a3a;
+  pointer-events: auto;
+}
+
+.btn-abort {
+  background: #d32f2f;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background 0.2s;
+  pointer-events: auto;
+}
+
+.btn-abort:hover {
+  background: #f44336;
+}
+
+.btn-respond {
+  background: #4a90d9;
+  color: white;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  pointer-events: auto;
+}
+
+.btn-respond:hover {
+  background: #3a7bc8;
+}

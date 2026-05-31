@@ -1,0 +1,8 @@
+fastapi==0.135.2
+uvicorn==0.42.0
+pydantic==2.12.5
+python-multipart==0.0.22
+graphviz==0.21
+Pillow==12.1.1
+numpy==2.4.3
+python-dateutil==2.9.0.post0

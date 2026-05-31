@@ -1,0 +1,17 @@
+MODELS_OUTPUT_LOCATION = '/Users/vwn277/projects/fedtlike/test'
+
+
+FREECAD_LOCATION = '/Applications/FreeCAD.app/Contents/Resources/lib'
+FONT_LOCATION = "/Library/Fonts/DejaVuSans.ttf"
+
+
+VISICUT_LOCATION = 'C:/Program Files (x86)/VisiCut/VisiCut.exe'
+
+
+BAMBU_SLICER_LOCATION = '/Applications/BambuStudio.app/Contents/MacOS/BambuStudio'
+BAMBU_MACHINE_SETTINGS_LOCATION = '/Users/vwn277/projects/fedtlike/FEDT/machine.json'
+BAMBU_PROCESS_SETTINGS_LOCATION = '/Users/vwn277/projects/fedtlike/FEDT/process.json'
+
+
+PRUSA_SLICER_LOCATION = 'C:/Users/fadhi/UNI/Master Thesis/FEDT/fake_slicer.bat'
+PRUSA_CONFIG_LOCATION = 'C:/Users/fadhi/UNI/Master Thesis/FEDT/prusa/config.ini'

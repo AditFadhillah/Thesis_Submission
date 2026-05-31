@@ -1,0 +1,27 @@
+.output-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.output-display {
+  flex: 1;
+  padding: 1.5rem;
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  overflow: auto;
+}
+
+.output-display pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.placeholder {
+  color: #666;
+  font-style: italic;
+}

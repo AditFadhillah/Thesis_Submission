@@ -1,0 +1,45 @@
+.code-panel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.panel-toolbar {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  background-color: #252526;
+  border-bottom: 1px solid #3e3e42;
+}
+
+.btn-small {
+  padding: 0.4rem 0.8rem;
+  background-color: #3e3e42;
+  color: #e0e0e0;
+  border: 1px solid #555;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-small:hover {
+  background-color: #4e4e52;
+}
+
+.code-display {
+  flex: 1;
+  margin: 0;
+  padding: 1.5rem;
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  overflow: auto;
+}
+
+.code-display code {
+  display: block;
+  white-space: pre;
+}
