@@ -47,7 +47,7 @@ npm run dev
 
 This command will:
 - Start the **FastAPI backend** on `http://localhost:5000`
-- Start the **React frontend** on `http://localhost:3001`
+- Start the **React frontend** on `http://localhost:3000`
 
 The application will automatically open in your default browser.
 
@@ -69,28 +69,12 @@ npm run dev
 
 ## Using the Visual Editor
 
-1. **Open the application** at `http://localhost:3001`
+1. **Open the application** at `http://localhost:3000`
 2. **Drag blocks** from the palette to the workspace
 3. **Connect blocks** to build your experiment
 4. **View generated code** in the Code panel
 5. **Click "Evaluate"** to preview design tables and flowcharts
 6. **Click "Execute"** to run the experiment interactively
-
-## Running FEDT Examples
-
-To run standalone FEDT experiment demonstrations:
-
-```bash
-cd FEDT
-python demo_circwood_ours.py
-```
-
-Available demonstrations include:
-- `demo_circwood_ours.py` - Material and grain direction experiment
-- `demo_blowfab_ours.py` - Incision pattern experiment
-- `demo_trilaterate_ours.py` - Placement response experiment
-- `demo_gid_ours.py` - Material and lighting experiment
-- And 18+ more examples
 
 ## Project Components
 
@@ -103,24 +87,6 @@ Visual block-based interface for FEDT built with:
 - **Backend:** FastAPI + Python
 - **Code Generation:** Custom Python generator for Blockly blocks
 - **Execution:** Dynamic module loading with SSE streaming for interactive experiments
-
-## Troubleshooting
-
-**Port already in use:**
-- Frontend default: `http://localhost:3001`
-- Backend default: `http://localhost:5000`
-- Check if these ports are available or modify in the configuration files
-
-**Missing dependencies:**
-```bash
-# Reinstall frontend dependencies
-cd web_app
-npm install
-
-# Reinstall backend dependencies
-cd web_app/server
-pip install -r requirements.txt
-```
 
 ## License
 
