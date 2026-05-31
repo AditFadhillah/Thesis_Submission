@@ -76,18 +76,6 @@ npm run dev
 5. **Click "Evaluate"** to preview design tables and flowcharts
 6. **Click "Execute"** to run the experiment interactively
 
-## Project Components
-
-### FEDT Library
-Core Python library for designing and executing fabrication experiments. Located in the `FEDT/` directory.
-
-### Web Application
-Visual block-based interface for FEDT built with:
-- **Frontend:** React + TypeScript + Blockly
-- **Backend:** FastAPI + Python
-- **Code Generation:** Custom Python generator for Blockly blocks
-- **Execution:** Dynamic module loading with SSE streaming for interactive experiments
-
 ## License
 
 This is academic research software submitted as part of a Master's thesis.
